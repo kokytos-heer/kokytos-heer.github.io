@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kokytos | GitHub Pages</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700&family=Noto+Serif+SC:wght@400;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="#" class="logo">Hi, Kokytos</a>
+            <ul class="nav-links">
+                <li><a href="#about">关于我</a></li>
+                <li><a href="#projects">项目</a></li>
+                <li><a href="#skills">技能</a></li>
+                <li><a href="#contact">联系</a></li>
+            </ul>
+            <div class="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 英雄区域 -->
+    <section class="hero">
+        <div class="hero-bg"></div>
+        <div class="container">
+            <div class="hero-content fade-in">
+                <h1 class="fade-in">你好，我是 <span>Kokytos</span></h1>
+                <p class="fade-in">专注于创建美观、响应式的现代网页应用</p>
+                <div class="hero-buttons fade-in">
+                    <a href="#projects" class="btn primary">查看项目</a>
+                    <a href="#contact" class="btn secondary">联系我</a>
+                </div>
+                <div class="social-links fade-in">
+                    <a href="https://github.com" target="_blank"><i class="fab fa-github"></i></a>
+                    <a href="https://linkedin.com" target="_blank"><i class="fab fa-linkedin"></i></a>
+                    <a href="https://twitter.com" target="_blank"><i class="fab fa-twitter"></i></a>
+                    <a href="https://codepen.io" target="_blank"><i class="fab fa-codepen"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="hero-decoration">
+            <div class="decoration-item"></div>
+            <div class="decoration-item"></div>
+            <div class="decoration-item"></div>
+        </div>
+    </section>
+
+    <!-- 关于我 -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="scroll-reveal">关于我</h2>
+            <div class="about-content">
+                <div class="about-text scroll-reveal">
+                    <p>我是一名充满激情的前端开发者，专注于创建用户友好、视觉吸引力强的网页应用。我热爱学习新技术，不断提升自己的技能，以确保我能够为项目带来最佳的解决方案。</p>
+                    <p>我拥有超过3年的前端开发经验，熟悉现代前端技术栈，包括HTML5、CSS3、JavaScript、React等。我注重代码质量和用户体验，致力于构建高性能、可维护的前端应用。</p>
+                    <p>除了前端开发，我也对UI/UX设计有浓厚的兴趣，能够从设计和开发两个角度思考问题，为用户创造更好的产品体验。</p>
+                </div>
+                <div class="about-image scroll-reveal">
+                    <div class="profile-pic">
+                        <img data-src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=professional%20front%20end%20developer%20portrait%20headshot&image_size=square"
+                            alt="前端开发者头像" class="lazy">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 项目展示 -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="scroll-reveal">我的项目</h2>
+            <div class="projects-grid">
+                <!-- 项目1 -->
+                <div class="project-card scroll-reveal">
+                    <div class="project-image">
+                        <img data-src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=modern%20web%20application%20dashboard%20interface&image_size=landscape_16_9"
+                            alt="项目1" class="lazy">
+                    </div>
+                    <div class="project-content">
+                        <h3>现代化仪表盘</h3>
+                        <p>使用React和Tailwind CSS构建的响应式仪表盘，具有实时数据可视化和用户友好的界面。</p>
+                        <div class="project-tech">
+                            <span>React</span>
+                            <span>Tailwind CSS</span>
+                            <span>Chart.js</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="btn small">查看演示</a>
+                            <a href="#" class="btn small secondary">GitHub</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- 项目2 -->
+                <div class="project-card scroll-reveal" style="transition-delay: 0.2s;">
+                    <div class="project-image">
+                        <img data-src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=e-commerce%20website%20interface&image_size=landscape_16_9"
+                            alt="项目2" class="lazy">
+                    </div>
+                    <div class="project-content">
+                        <h3>电子商务网站</h3>
+                        <p>完整的电子商务平台，包含产品展示、购物车、结账流程等功能，支持响应式设计。</p>
+                        <div class="project-tech">
+                            <span>Vue.js</span>
+                            <span>SCSS</span>
+                            <span>Firebase</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="btn small">查看演示</a>
+                            <a href="#" class="btn small secondary">GitHub</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- 项目3 -->
+                <div class="project-card scroll-reveal" style="transition-delay: 0.4s;">
+                    <div class="project-image">
+                        <img data-src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=portfolio%20website%20design&image_size=landscape_16_9"
+                            alt="项目3" class="lazy">
+                    </div>
+                    <div class="project-content">
+                        <h3>个人作品集网站</h3>
+                        <p>展示个人项目和技能的响应式作品集网站，具有现代设计和流畅的用户体验。</p>
+                        <div class="project-tech">
+                            <span>HTML5</span>
+                            <span>CSS3</span>
+                            <span>JavaScript</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="btn small">查看演示</a>
+                            <a href="#" class="btn small secondary">GitHub</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 技能 -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="scroll-reveal">我的技能</h2>
+            <div class="skills-container">
+                <div class="skill-category scroll-reveal">
+                    <h3>前端技术</h3>
+                    <div class="skill-list">
+                        <div class="skill-item scroll-reveal" style="transition-delay: 0.1s;">
+                            <div class="skill-name">HTML5</div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 95%;"></div>
+                            </div>
+                            <div class="skill-percentage">95%</div>
+                        </div>
+                        <div class="skill-item scroll-reveal" style="transition-delay: 0.2s;">
+                            <div class="skill-name">CSS3</div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 90%;"></div>
+                            </div>
+                            <div class="skill-percentage">90%</div>
+                        </div>
+                        <div class="skill-item scroll-reveal" style="transition-delay: 0.3s;">
+                            <div class="skill-name">JavaScript</div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 85%;"></div>
+                            </div>
+                            <div class="skill-percentage">85%</div>
+                        </div>
+                        <div class="skill-item scroll-reveal" style="transition-delay: 0.4s;">
+                            <div class="skill-name">React</div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 80%;"></div>
+                            </div>
+                            <div class="skill-percentage">80%</div>
+                        </div>
+                        <div class="skill-item scroll-reveal" style="transition-delay: 0.5s;">
+                            <div class="skill-name">Vue.js</div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 75%;"></div>
+                            </div>
+                            <div class="skill-percentage">75%</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-category scroll-reveal" style="transition-delay: 0.3s;">
+                    <h3>工具与其他</h3>
+                    <div class="skill-list">
+                        <div class="skill-item scroll-reveal" style="transition-delay: 0.4s;">
+                            <div class="skill-name">Git</div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 90%;"></div>
+                            </div>
+                            <div class="skill-percentage">90%</div>
+                        </div>
+                        <div class="skill-item scroll-reveal" style="transition-delay: 0.5s;">
+                            <div class="skill-name">Webpack</div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 75%;"></div>
+                            </div>
+                            <div class="skill-percentage">75%</div>
+                        </div>
+                        <div class="skill-item scroll-reveal" style="transition-delay: 0.6s;">
+                            <div class="skill-name">Figma</div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 80%;"></div>
+                            </div>
+                            <div class="skill-percentage">80%</div>
+                        </div>
+                        <div class="skill-item scroll-reveal" style="transition-delay: 0.7s;">
+                            <div class="skill-name">Responsive Design</div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 95%;"></div>
+                            </div>
+                            <div class="skill-percentage">95%</div>
+                        </div>
+                        <div class="skill-item scroll-reveal" style="transition-delay: 0.8s;">
+                            <div class="skill-name">Accessibility</div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 85%;"></div>
+                            </div>
+                            <div class="skill-percentage">85%</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 联系 -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="scroll-reveal">联系我</h2>
+            <div class="contact-content">
+                <div class="contact-info scroll-reveal">
+                    <p>如果您有任何问题或合作机会，欢迎随时联系我。</p>
+                    <div class="contact-details">
+                        <div class="contact-item scroll-reveal" style="transition-delay: 0.1s;">
+                            <i class="fas fa-envelope"></i>
+                            <span>email@cn.r4fl9@gmail.com</span>
+                        </div>
+
+                        <div class="contact-item scroll-reveal" style="transition-delay: 0.3s;">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Changsha, China</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info scroll-reveal">
+                    <h3>Kokytos</h3>
+                    <p>专注于创建美观、响应式的现代网页应用</p>
+                </div>
+                <div class="footer-links scroll-reveal" style="transition-delay: 0.2s;">
+                    <a href="#about">关于我</a>
+                    <a href="#projects">项目</a>
+                    <a href="#skills">技能</a>
+                    <a href="#contact">联系</a>
+                </div>
+                <div class="footer-social scroll-reveal" style="transition-delay: 0.4s;">
+                    <a href="https://github.com" target="_blank"><i class="fab fa-github"></i></a>
+                    <a href="https://linkedin.com" target="_blank"><i class="fab fa-linkedin"></i></a>
+                    <a href="https://twitter.com" target="_blank"><i class="fab fa-twitter"></i></a>
+                    <a href="https://codepen.io" target="_blank"><i class="fab fa-codepen"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom scroll-reveal" style="transition-delay: 0.6s;">
+                <p>&copy; 2026 Kokytos. 保留所有权利.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 加载界面 -->
+    <div class="loading-screen">
+        <div class="loading-content">
+            <div class="loading-logo">
+                <span>Kokytos</span>
+            </div>
+            <div class="loading-animation">
+                <div class="loading-circle"></div>
+                <div class="loading-circle"></div>
+                <div class="loading-circle"></div>
+                <div class="loading-circle"></div>
+            </div>
+            <div class="loading-text">加载中...</div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
